@@ -5,7 +5,7 @@ from flask import Flask, request, jsonify
 app = Flask(__name__)
 
 BOT_TOKEN    = os.environ.get("BOT_TOKEN",    "8844664885:AAHl8YY3lEbaRb8msvPtI-b5mE7fM4ZYbJo")
-MINI_APP_URL = os.environ.get("MINI_APP_URL", "https://watch-earn-psi.vercel.app/")
+MINI_APP_URL = os.environ.get("MINI_APP_URL", "https://watch-and-earn-topaz.vercel.app/")
 FB_DB_URL    = os.environ.get("FB_DB_URL",    "https://watch-and-earn-4f859-default-rtdb.firebaseio.com/")
 TELEGRAM_API = f"https://api.telegram.org/bot{BOT_TOKEN}"
 
